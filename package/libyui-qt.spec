@@ -25,7 +25,7 @@ Release:        0
 %define         so_version 16
 %define         bin_name %{name}%{so_version}
 
-BuildRequires:  cmake >= 3.10
+BuildRequires:  cmake >= 3.17
 BuildRequires:  fontconfig-devel
 BuildRequires:  gcc-c++
 BuildRequires:  pkg-config

@@ -26,7 +26,7 @@ Release:        0
 %define         bin_name %{name}%{so_version}
 
 BuildRequires:  boost-devel
-BuildRequires:  cmake >= 3.10
+BuildRequires:  cmake >= 3.17
 BuildRequires:  gcc-c++
 BuildRequires:  jsoncpp-devel
 BuildRequires:  libmicrohttpd-devel

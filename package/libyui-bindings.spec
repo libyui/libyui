@@ -28,7 +28,7 @@ Group:          Development/Sources
 URL:            https://github.com/libyui/libyui-bindings
 BuildRoot:      %{_tmppath}/%{name}-%{version}-build
 
-BuildRequires:  cmake
+BuildRequires:  cmake >= 3.17
 BuildRequires:  gcc-c++
 # New cmake build environment
 BuildRequires:  libyui-devel >= %{version}

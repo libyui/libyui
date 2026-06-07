@@ -5,6 +5,9 @@ include( GNUInstallDirs )       # set CMAKE_INSTALL_INCLUDEDIR, ..._LIBDIR
 
 # Check if the libs we link against are available
 
+if(POLICY CMP0167)
+  cmake_policy(SET CMP0167 NEW)
+endif()
 find_package( Boost REQUIRED ) # pkg boost-devel
 find_library( JSONCPP_LIB    NAMES jsoncpp    REQUIRED ) # pkg jsoncpp-devel
 find_library( MICROHTTPD_LIB NAMES microhttpd REQUIRED ) # pkg libmicrohttpd-devel
