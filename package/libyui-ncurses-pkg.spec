@@ -28,7 +28,7 @@ Release:        0
 
 BuildRequires:  %{libzypp_devel_version}
 BuildRequires:  boost-devel
-BuildRequires:  cmake >= 3.10
+BuildRequires:  cmake >= 3.17
 BuildRequires:  gcc-c++
 BuildRequires:  libyui-devel >= %{version}
 BuildRequires:  libyui-ncurses-devel >= %{version}
